@@ -1,0 +1,6 @@
+nine-seconds-video.mp4
+out/
+video-build/
+*.mp4
+*.webm
+*.jpg
